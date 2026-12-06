@@ -29,10 +29,10 @@ export const headerData = {
           text: '日本語',
           href: '/ja',
         },
-        {
+       /* {
           text: '繁體中文',
           href: '/zh',
-        },
+        }*/,
       ],
     },
   ],
