@@ -32,7 +32,7 @@ export const headerData = {
        /* {
           text: '繁體中文',
           href: '/zh',
-        }*/,
+        },*/
       ],
     },
   ],
