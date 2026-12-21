@@ -1,32 +1,27 @@
-_Last updated_: November 25, 2026
+---
+title: 'Terms and Conditions'
+layout: '~/layouts/MarkdownLayout.astro'
+---
 
-Welcome to **kansogoods.com**, operated by **kansoGoods** ("we", "us", or "our"). By accessing this website or submitting a wholesale inquiry, you agree to the following Terms and Conditions.
+_Last updated_: December 21, 2026
+
+Welcome to **kansogoods.com**, operated by **SHENZHEN KANSO CREATIVE CO., LTD.** under the B2B wholesale brand **Kanso Goods** ("kansoGoods", "we", "us", or "our"). By accessing this website or submitting a wholesale inquiry, you agree to the following Terms and Conditions.
 
 ## B2B Wholesale Purpose
 
-This website serves as a B2B product showcase and inquiry portal for retailers, bookstores, gift shops, and wholesale buyers. Product descriptions, images, and specifications on the site are provided for general reference and do not constitute a binding retail offer.
+This website serves as a B2B product showcase and inquiry portal for retailers, independent bookstores, gift shops, hobby stores, and wholesale distributors. Product descriptions, images, and specifications on the site are provided for general trade reference and do not constitute a binding retail offer to individual consumers.
 
-## Quotations, MOQ & Orders
+## Quotations, Trade Terms & Orders
 
-* **Quotations & Pricing:** Wholesale price lists and freight quotes are provided upon inquiry and are subject to confirmation based on order volume, packaging requirements, and shipping terms (such as EXW, FOB, or DDP).
-* **Minimum Order Quantity (MOQ):** Standard trial wholesale orders start from 1 carton per model or mixed cartons as confirmed in your official proforma invoice (PI).
-* **Packaging & Branding:** Unless custom branding is explicitly agreed upon in writing, wholesale products are supplied in clean neutral packaging without third-party factory logos.
+- **Quotations & Trade Terms:** All wholesale price lists, proforma invoices (PI), and commercial invoices are structured under **EXW or FOB Shenzhen (Incoterms® 2020)** unless otherwise agreed in writing. Pricing is subject to confirmation based on order volume and packaging specifications. Upon request, we can coordinate cargo handover to your designated freight forwarder or obtain reference air express and sea freight estimates from third-party logistics partners.
+- **Minimum Order Quantity (MOQ):** Standard trial wholesale orders start from 1 carton (including consolidated mixed-SKU cartons across eligible in-stock designs), as confirmed in your official Proforma Invoice.
+- **Packaging & Branding:** Unless custom OEM packaging is agreed upon in writing, standard export orders are supplied in clean, neutral retail packaging without third-party factory logos, leaving space for importer or retail barcode labels.
+- **Air-Freight Safety Compliance:** To comply with international air transport regulations and facilitate smooth customs clearance, standard export kits ship without liquid glue or batteries (noted inside the English illustrated manual).
 
 ## Intellectual Property
 
-All original website copy, layout designs, custom product photography, and the **kansoGoods** name and logo displayed on this website are the property of kansoGoods and may not be reproduced or used for commercial purposes without prior written permission.
+All original website copy, layout designs, curated catalog materials, and the **Kanso Goods / kansoGoods** name and logo displayed on this website are the property of **SHENZHEN KANSO CREATIVE CO., LTD.** and may not be reproduced or used for unauthorized commercial purposes without prior written permission.
 
 ## Limitation of Liability
 
-While we strive to keep product specifications and stock availability accurate, kansoGoods shall not be liable for any indirect or consequential damages arising from the use of this website or delays caused by international carriers and customs clearance.
-
-## Changes to These Terms
-
-We reserve the right to update these Terms and Conditions at any time. Updated terms take effect immediately upon posting on this page.
-
-## Contact Us
-
-If you have any questions regarding these Terms and Conditions or our wholesale terms, please contact us:
-
-* **By email:** info@kansogoods.com
-* **Website:** [https://kansogoods.com](https://kansogoods.com)
+While we strive to keep product specifications and
