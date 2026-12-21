@@ -12,7 +12,7 @@ const metadata = {
 <Layout metadata={metadata}>
   <!-- 顶部商业公告横幅 -->
   <div class="bg-[#78350f] text-amber-50 text-xs sm:text-sm py-2.5 px-4 text-center tracking-wide font-medium">
-    ✨ Wholesale B2B Supply · 1-Carton Trial Orders Available · Neutral Packaging · Global Shipping
+    ✨ Wholesale B2B Supply · 300+ SKUs · 1-Carton Mixed Trial MOQ · Neutral Packaging · EXW &amp; FOB Shenzhen
   </div>
 
   <!-- 1. 暖米色杂志画廊风首屏 (左文右大图) -->
@@ -22,20 +22,20 @@ const metadata = {
         <!-- 左侧文案区 -->
         <div class="lg:col-span-6 text-left">
           <span class="inline-block text-xs font-bold uppercase tracking-widest text-[#92400e] bg-amber-900/10 px-3.5 py-1.5 rounded-full mb-5">
-  Curated B2B & Small-Batch Supply
-</span>
+            Curated B2B &amp; Small-Batch Supply
+          </span>
           <h1 class="text-4xl sm:text-5xl lg:text-[3.25rem] font-serif font-bold text-stone-900 dark:text-white leading-[1.15] tracking-tight">
-           Crafted Miniature Worlds for <span class="text-[#b45309] italic">Your Growing Business</span>
+            Crafted Miniature Worlds for <span class="text-[#b45309] italic">Your Growing Business</span>
           </h1>
           <p class="mt-6 text-lg text-stone-600 dark:text-stone-300 leading-relaxed max-w-xl">
-            Curated LED DIY Book Nooks, Miniature Dollhouses & Wooden 3D Mechanical Puzzles. Supported by <strong class="text-stone-800 dark:text-white">1-carton low MOQ</strong>, clean neutral boxes, and fast global dispatch.
+            Curated LED DIY Book Nooks, Miniature Dollhouses &amp; Wooden 3D Mechanical Puzzles across 300+ designs. Supported by <strong class="text-stone-800 dark:text-white">1-carton mixed-SKU trial MOQ</strong>, clean neutral retail boxes, and transparent EXW / FOB Shenzhen terms.
           </p>
           <div class="mt-8 flex flex-wrap gap-4">
             <a
-              href="/contact"
+              href="#inquiry"
               class="inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-white bg-[#92400e] hover:bg-[#78350f] rounded-full shadow-md hover:shadow-lg transition-all"
             >
-              Get Wholesale Price List
+              Get EXW / FOB Price List
             </a>
             <a
               href="#products"
@@ -47,16 +47,16 @@ const metadata = {
           <!-- 信任数据小标签 -->
           <div class="mt-10 pt-6 border-t border-amber-900/10 grid grid-cols-3 gap-4 text-sm">
             <div>
-              <p class="font-bold text-stone-900 dark:text-white text-base">1 Carton</p>
-              <p class="text-stone-500 text-xs mt-0.5">Low Trial MOQ</p>
+              <p class="font-bold text-stone-900 dark:text-white text-base">300+ SKUs</p>
+              <p class="text-stone-500 text-xs mt-0.5">1-Carton Mixed MOQ</p>
             </div>
             <div>
               <p class="font-bold text-stone-900 dark:text-white text-base">Neutral Box</p>
               <p class="text-stone-500 text-xs mt-0.5">Zero Factory Logos</p>
             </div>
             <div>
-              <p class="font-bold text-stone-900 dark:text-white text-base">7 Days</p>
-              <p class="text-stone-500 text-xs mt-0.5">In-Stock Dispatch</p>
+              <p class="font-bold text-stone-900 dark:text-white text-base">EXW / FOB</p>
+              <p class="text-stone-500 text-xs mt-0.5">3–7 Day Dispatch</p>
             </div>
           </div>
         </div>
@@ -66,7 +66,7 @@ const metadata = {
           <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800 bg-amber-100">
             <img
               src="/product/product-1.jpg"
-              alt="DIY Book Nook & Wooden 3D Puzzle Collection"
+              alt="DIY Book Nook & Wooden 3D Puzzle Wholesale Collection"
               class="w-full h-auto object-cover aspect-square"
             />
           </div>
@@ -79,28 +79,82 @@ const metadata = {
   <section id="products" class="py-16 md:py-24 bg-white dark:bg-slate-950">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-2xl mx-auto mb-14">
-        <p class="text-xs font-bold tracking-widest uppercase text-[#92400e]">Featured Wholesale Catalog</p>
+        <p class="text-xs font-bold tracking-widest uppercase text-[#92400e]">Featured Wholesale Assortment</p>
         <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 dark:text-white mt-2">
-          Bestselling Book Nooks & Wooden Puzzles
+          Bestselling Book Nooks &amp; Wooden Puzzles
         </h2>
         <p class="mt-3 text-base text-stone-600 dark:text-stone-400">
-          Precision laser-cut basswood kits with warm touch-sensor LED lighting. Mix designs in a single trial carton.
+          Precision laser-cut basswood kits with warm touch-sensor LED lighting. Mix designs freely from our 300+ SKU catalog in a single trial carton.
         </p>
       </div>
 
-      <!-- 3列画廊卡片（当前暂用 hero.png 占位防裂图，传好 p1~p5 后替换文件名即可） -->
+      <!-- 3列画廊卡片（后续如需标注具体型号，可直接在 title 前加上如 [SJ-023]） -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         {[
-          { tag: 'LED Book Nook', title: 'Classic Bookshelf Alley Kit', desc: 'Warm touch-sensor LED · 220+ laser-cut pieces · Neutral box', img: '/product/product-2.webp' },
-          { tag: 'LED Book Nook', title: 'Vintage Street & Cafe Scene', desc: 'Dust cover included · English illustrated manual', img: '/product/product-3.webp' },
-          { tag: '3D Wooden Puzzle', title: 'Mechanical Architecture Model', desc: 'Glue-free mortise & tenon assembly · Natural basswood', img: '/product/product-4.jpg'},
-          { tag: 'Bestseller', title: 'Magic Study Miniature Nook', desc: 'Top bookstore & gift shop SKU · Rich miniature details', img: '/product/product-5.jpg'},
-          { tag: 'Miniature House', title: 'Botanical Garden Greenhouse', desc: 'Intricate glasshouse accessories · High holiday gift appeal', img: '/product/product-6.webp' },
-          { tag: 'Music Box Kit', title: 'Rotating Wooden Music Box', desc: 'Smooth mechanical movement · Pre-tested wind-up core', img: '/product/product-7.webp' },
-        { tag: 'Miniature House', title: 'Japanese Cat Izakaya Miniature House', desc: 'Sakura noren & lantern details · High-appeal gift shop SKU', img: '/product/product-8.webp' },
-            { tag: 'Miniature House', title: 'Alchemist Astrological Study Kit', desc: 'Two-story wizard study with warm LED · Strong bookstore appeal', img: '/product/product-9.webp' },
-            { tag: 'LED Book Nook', title: 'Medieval Tavern LED Book Nook', desc: 'Front touch-sensor warm lighting · Multi-level European tavern', img: '/product/product-10.webp' },
-].map((item) => (
+          {
+            tag: 'LED Book Nook',
+            title: 'Classic Bookshelf Alley Kit',
+            desc: 'Warm touch-sensor LED · 220+ laser-cut pieces · English manual',
+            spec: 'Neutral Retail Box · Mixed-Carton Eligible',
+            img: '/product/product-2.webp',
+          },
+          {
+            tag: 'LED Book Nook',
+            title: 'Vintage Street & Cafe Scene',
+            desc: 'Dust cover included · Step-by-step English illustrated manual',
+            spec: 'Neutral Retail Box · Mixed-Carton Eligible',
+            img: '/product/product-3.webp',
+          },
+          {
+            tag: '3D Wooden Puzzle',
+            title: 'Mechanical Architecture Model',
+            desc: 'Glue-free mortise & tenon assembly · Paintable natural basswood',
+            spec: 'Craft & Gift Shop Pick · Mixed-Carton Eligible',
+            img: '/product/product-4.jpg',
+          },
+          {
+            tag: 'Bookstore Bestseller',
+            title: 'Magic Study Miniature Nook',
+            desc: 'High-margin bookstore & gift shop SKU · Rich miniature details',
+            spec: 'Neutral Retail Box · Mixed-Carton Eligible',
+            img: '/product/product-5.jpg',
+          },
+          {
+            tag: 'Miniature House',
+            title: 'Botanical Garden Greenhouse',
+            desc: 'Intricate transparent greenhouse framing · Strong seasonal gift appeal',
+            spec: 'Neutral Retail Box · Mixed-Carton Eligible',
+            img: '/product/product-6.webp',
+          },
+          {
+            tag: 'Music Box Kit',
+            title: 'Rotating Wooden Music Box',
+            desc: 'Smooth mechanical movement · Pre-tested wind-up musical core',
+            spec: 'Gift Boutique Favorite · Mixed-Carton Eligible',
+            img: '/product/product-7.webp',
+          },
+          {
+            tag: 'Miniature House',
+            title: 'Japanese Cat Izakaya Miniature House',
+            desc: 'Sakura noren & warm lantern details · Strong lifestyle store appeal',
+            spec: 'Neutral Retail Box · Mixed-Carton Eligible',
+            img: '/product/product-8.webp',
+          },
+          {
+            tag: 'Miniature House',
+            title: 'Alchemist Astrological Study Kit',
+            desc: 'Two-story study with warm LED · Popular fantasy bookstore pairing',
+            spec: 'Neutral Retail Box · Mixed-Carton Eligible',
+            img: '/product/product-9.webp',
+          },
+          {
+            tag: 'LED Book Nook',
+            title: 'Medieval Tavern LED Book Nook',
+            desc: 'Front touch-sensor warm lighting · Multi-level tavern architecture',
+            spec: 'Neutral Retail Box · Mixed-Carton Eligible',
+            img: '/product/product-10.webp',
+          },
+        ].map((item) => (
           <div class="group bg-[#FAF6F0]/60 dark:bg-slate-900 rounded-2xl overflow-hidden border border-amber-900/10 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
             <div class="aspect-square overflow-hidden bg-amber-100/50">
               <img
@@ -115,22 +169,67 @@ const metadata = {
               </span>
               <h3 class="text-xl font-serif font-bold text-stone-900 dark:text-white mt-3">{item.title}</h3>
               <p class="text-sm text-stone-600 dark:text-stone-400 mt-2">{item.desc}</p>
+              <p class="text-xs font-medium text-[#78350f] dark:text-amber-300/90 mt-2">{item.spec}</p>
               <div class="mt-5 pt-4 border-t border-amber-900/10 flex justify-between items-center text-sm">
-                <span class="font-medium text-stone-600 dark:text-stone-300">MOQ: 1 Carton</span>
-                <a href="/contact" class="text-[#92400e] font-bold hover:underline">Request Price List →</a>
+                <span class="font-medium text-stone-600 dark:text-stone-300">MOQ: 1 Mixed Carton</span>
+                <a href="#inquiry" class="text-[#92400e] font-bold hover:underline">Get EXW/FOB Quote →</a>
               </div>
             </div>
           </div>
         ))}
       </div>
 
-      <div class="text-center mt-14">
+      <div class="text-center mt-14 space-y-3">
         <a
-          href="/contact"
+          href="#inquiry"
           class="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white bg-[#92400e] hover:bg-[#78350f] rounded-full shadow-md transition-all"
         >
-          Request Full SKU Digital Catalog & Price List
+          Request Full 300+ SKU Catalog &amp; EXW/FOB Price Sheet
         </a>
+        <p class="text-sm text-stone-500 dark:text-stone-400">
+          Prefer direct email without forms? Write to Wing at{' '}
+          <a
+            href="mailto:wing@kansogoods.com?subject=Wholesale%20Catalog%20%26%20Price%20List%20Inquiry%20(KansoGoods)"
+            class="font-semibold text-[#92400e] underline"
+          >
+            wing@kansogoods.com
+          </a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2.5 新增：B2B 交付标准与零售合规细节（解决买家背调核心顾虑） -->
+  <section class="py-14 bg-[#FAF6F0] border-y border-amber-900/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="text-xs font-bold tracking-widest uppercase text-[#92400e]">Export &amp; Retail Readiness</p>
+        <h2 class="text-2xl md:text-3xl font-serif font-bold text-stone-900 mt-2">
+          Built for Smooth Customs &amp; Brick-and-Mortar Display
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-amber-900/10 shadow-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#92400e] mb-2">01 · Channel Protection</p>
+          <h3 class="text-lg font-bold text-stone-900">Unbranded Neutral Outer Boxes</h3>
+          <p class="mt-2 text-sm text-stone-600 leading-relaxed">
+            Boxes ship without factory logos or domestic QR codes, leaving clean space for your store barcode, price tag, or importer compliance label.
+          </p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-amber-900/10 shadow-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#92400e] mb-2">02 · Air-Freight Compliant</p>
+          <h3 class="text-lg font-bold text-stone-900">No Liquid Glue or Battery Holds</h3>
+          <p class="mt-2 text-sm text-stone-600 leading-relaxed">
+            Export kits exclude liquid glue and batteries for smooth air customs clearance (noted in the English manual)—making craft wood glue an easy checkout add-on.
+          </p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-amber-900/10 shadow-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#92400e] mb-2">03 · Multi-Factory Consolidation</p>
+          <h3 class="text-lg font-bold text-stone-900">Dongguan Supply &amp; Pre-Shipment QC</h3>
+          <p class="mt-2 text-sm text-stone-600 leading-relaxed">
+            We consolidate top designs across specialized Dongguan workshops, verifying LED touch modules, music cores, and English manuals before dispatch.
+          </p>
+        </div>
       </div>
     </div>
   </section>
@@ -139,27 +238,27 @@ const metadata = {
   <Features
     id="features"
     tagline="Why Partner With Kanso Goods"
-    title="Designed for Retailers, Bookstores & Distributors"
-    subtitle="Boutique product aesthetics paired with flexible wholesale terms to maximize your retail margins."
+    title="Designed for Bookstores, Gift Shops & Hobby Retailers"
+    subtitle="Boutique wooden craft aesthetics paired with transparent EXW/FOB wholesale terms."
     items={[
       {
-        title: '1-Carton Low MOQ Trial Orders',
-        description: 'Test customer response with just 1 carton. Mix bestselling Book Nooks and 3D Puzzles in one order.',
+        title: '1-Carton Mixed-SKU Trial MOQ',
+        description: 'Test customer demand starting from 1 mixed carton across 300+ Book Nooks, Miniature Houses, and 3D Wooden Puzzles.',
         icon: 'tabler:box',
       },
       {
-        title: 'Neutral & Unbranded Packaging',
-        description: 'Clean packaging with zero factory logos—protecting your channel pricing and ready for private-label stickers.',
+        title: 'Neutral & Retail-Ready Packaging',
+        description: 'Clean export packaging with zero factory branding—protecting your retail margins and ready for store barcode stickers.',
         icon: 'tabler:package',
       },
       {
-        title: 'Curated Supply Global Shipping',
-        description: 'Competitive tiered USD pricing directly from vetted Dongguan & Shenzhen manufacturing lines.',
+        title: 'Direct Dongguan Factory Pricing',
+        description: 'Competitive tiered USD pricing under EXW or FOB Shenzhen directly from our partnered Dongguan production lines.',
         icon: 'tabler:currency-dollar',
       },
       {
-        title: 'Pre-Shipment QC & Global Door-to-Door',
-        description: 'Strict pre-shipment inspection with air express, sea freight, and DDP delivery worldwide.',
+        title: 'Pre-Shipment QC & Flexible Freight',
+        description: 'Pre-shipment LED and parts inspection with smooth handover to your forwarder, or air/sea estimates via logistics partners.',
         icon: 'tabler:world',
       },
     ]}
@@ -171,223 +270,267 @@ const metadata = {
     title="Simple 3-Step Wholesale Process"
     items={[
       {
-        title: 'Step 1: <span class="font-medium">Request Digital Catalog & Price List</span>',
-        description: 'Email us your store type and target region for carton specs, gross weight, and Global Shipping prices.',
+        title: 'Step 1: <span class="font-medium">Request 300+ SKU Catalog & EXW/FOB Sheet</span>',
+        description: 'Email wing@kansogoods.com or submit the form below with your store type and country for carton specs, gross weight, and tiered pricing.',
         icon: 'tabler:file-spreadsheet',
       },
       {
-        title: 'Step 2: <span class="font-medium">Confirm 1-Carton Trial Selection</span>',
-        description: 'Choose your trial SKUs starting from 1 carton. In-stock inventory dispatches within 3–7 business days.',
+        title: 'Step 2: <span class="font-medium">Confirm 1-Carton Mixed Trial Selection</span>',
+        description: 'Pick and mix your trial assortment starting from 1 carton. In-stock models are packed and ready within 3–7 business days.',
         icon: 'tabler:shopping-cart',
       },
       {
-        title: 'Step 3: <span class="font-medium">Inspection & Global Delivery</span>',
-        description: 'Receive pre-shipment inspection photos and shipping documents before dispatch to your warehouse.',
+        title: 'Step 3: <span class="font-medium">QC Verification & Freight Handover</span>',
+        description: 'Review pre-shipment inspection photos and export invoices before cargo handover to your designated forwarder or partnered carrier.',
         icon: 'tabler:truck-delivery',
       },
     ]}
   />
 
   <!-- 5. 分类折叠式 B2B FAQ 区块 -->
-<section id="faq" class="py-16 md:py-24 bg-white border-t border-amber-900/10">
-  <div class="max-w-4xl mx-auto px-4 sm:px-6">
-    <div class="text-center mb-12">
-      <p class="text-xs font-bold tracking-widest uppercase text-[#92400e]">FAQS</p>
-      <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mt-2">
-        Frequently Asked Questions
-      </h2>
-    </div>
-
-    <div class="space-y-10">
-      <!-- 分类 1：Wholesale Orders & Pricing -->
-      <div>
-        <div class="flex items-center gap-2.5 bg-[#FAF6F0] border-l-4 border-[#78350f] px-4 py-3 mb-2">
-          <span class="text-lg">🛒</span>
-          <h3 class="text-lg font-bold text-[#78350f]">Wholesale Orders &amp; Pricing</h3>
-        </div>
-        <div class="divide-y divide-stone-200 border-b border-stone-200">
-          <details class="group py-4">
-            <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
-              <span>1. What is your minimum order quantity (MOQ), and can I mix designs?</span>
-              <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
-            </summary>
-            <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
-              Our trial MOQ starts at just 1 carton. For in-stock models, you are welcome to mix different Book Nooks, Dollhouses, and 3D Wooden Puzzles within a single trial carton to test retail demand before scaling up.
-            </p>
-          </details>
-
-          <details class="group py-4">
-            <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
-              <span>2. How do I request your catalog and wholesale price list?</span>
-              <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
-            </summary>
-            <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
-              Simply fill out the inquiry form below or email <a href="mailto:info@kansogoods.com" class="text-[#92400e] underline">info@kansogoods.com</a> with your store type and destination country. We will send our 100+ SKU digital catalog, carton specs, and tiered wholesale price list within 12 hours.
-            </p>
-          </details>
-        </div>
-      </div>
-
-      <!-- 分类 2：Packaging & Product Compliance -->
-      <div>
-        <div class="flex items-center gap-2.5 bg-[#FAF6F0] border-l-4 border-[#78350f] px-4 py-3 mb-2">
-          <span class="text-lg">📦</span>
-          <h3 class="text-lg font-bold text-[#78350f]">Packaging &amp; Product Compliance</h3>
-        </div>
-        <div class="divide-y divide-stone-200 border-b border-stone-200">
-          <details class="group py-4">
-            <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
-              <span>3. Do the product boxes display any factory brand names?</span>
-              <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
-            </summary>
-            <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
-              No. All wholesale orders ship in clean, neutral retail packaging with zero factory logos—protecting your channel pricing and allowing you to easily apply your own retail barcodes or brand stickers.
-            </p>
-          </details>
-
-          <details class="group py-4">
-            <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
-              <span>4. Are instruction manuals in English, and do kits meet safety standards?</span>
-              <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
-            </summary>
-            <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
-              Yes. Every kit includes a detailed, full-color English illustrated manual. Our products are made from eco-friendly basswood and non-toxic materials compliant with EN71, CE, and ASTM standards (test reports available upon request).
-            </p>
-          </details>
-        </div>
-      </div>
-
-      <!-- 分类 3：Shipping & Quality Guarantee -->
-      <div>
-        <div class="flex items-center gap-2.5 bg-[#FAF6F0] border-l-4 border-[#78350f] px-4 py-3 mb-2">
-          <span class="text-lg">🚚</span>
-          <h3 class="text-lg font-bold text-[#78350f]">Shipping &amp; Quality Guarantee</h3>
-        </div>
-        <div class="divide-y divide-stone-200 border-b border-stone-200">
-          <details class="group py-4">
-            <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
-              <span>5. How fast do you dispatch orders, and what shipping options are available?</span>
-              <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
-            </summary>
-            <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
-              In-stock trial orders dispatch within 3–7 business days. We support flexible global delivery including DDP door-to-door air express (5–9 days), sea freight, or delivery to your designated freight forwarder.
-            </p>
-          </details>
-
-          <details class="group py-4">
-            <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
-              <span>6. How is product quality inspected before shipment?</span>
-              <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
-            </summary>
-            <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
-              Every batch undergoes strict pre-shipment QC, including accessory weight/count verification, 100% power-on testing for touch-sensor LED modules, and wind-up checks for music box movements. Inspection photos are shared prior to dispatch.
-            </p>
-          </details>
-
-          <details class="group py-4">
-            <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
-              <span>7. What if parts are missing or damaged during transit?</span>
-              <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
-            </summary>
-            <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
-              If any wooden sheets, acrylic dust covers, or electronic parts are damaged in transit or missing, simply send us a photo and we will include free replacement parts in your next shipment or dispatch them via express courier.
-            </p>
-          </details>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-  <!-- 底部 B2B 在线询盘表单区 -->
-<section id="inquiry" class="py-16 md:py-24 bg-[#FAF6F0]">
-  <div class="max-w-4xl mx-auto px-4 sm:px-6">
-    <div class="bg-white rounded-3xl shadow-xl border border-amber-900/10 p-8 md:p-12">
-      <div class="text-center max-w-2xl mx-auto mb-8">
-        <p class="text-xs font-bold tracking-widest uppercase text-[#92400e]">Wholesale Price List &amp; Catalog</p>
+  <section id="faq" class="py-16 md:py-24 bg-white border-t border-amber-900/10">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-12">
+        <p class="text-xs font-bold tracking-widest uppercase text-[#92400e]">FAQS</p>
         <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mt-2">
-          Ready to Stock Bestselling Wooden Kits?
+          Frequently Asked Questions
         </h2>
-        <p class="mt-3 text-base text-stone-600">
-          Submit your inquiry below to receive our latest 100+ SKU digital catalog, carton specs, and wholesale price list within 12 hours.
-        </p>
       </div>
 
-      <form action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
-        <input type="hidden" name="access_key" value="8dfb5b66-c7b7-4c72-83db-b36d3817da76" />
-        <input type="hidden" name="subject" value="New B2B Wholesale Inquiry - Kanso Goods" />
-        <input type="hidden" name="from_name" value="Kanso Goods Website" />
-        <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          <div>
-            <label class="block text-sm font-medium text-stone-700 mb-1.5">Name *</label>
-            <input
-              type="text"
-              name="name"
-              required
-              placeholder="e.g. Sarah Jenkins"
-              class="w-full rounded-xl border border-stone-300 px-4 py-3 text-stone-900 focus:border-[#92400e] focus:outline-none"
-            />
-          </div>
-          <div>
-            <label class="block text-sm font-medium text-stone-700 mb-1.5">Email *</label>
-            <input
-              type="email"
-              name="email"
-              required
-              placeholder="sarah@yourstore.com"
-              class="w-full rounded-xl border border-stone-300 px-4 py-3 text-stone-900 focus:border-[#92400e] focus:outline-none"
-            />
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          <div>
-            <label class="block text-sm font-medium text-stone-700 mb-1.5">Company / Store Name *</label>
-            <input
-              type="text"
-              name="company"
-              required
-              placeholder="e.g. Maple Leaf Bookstore"
-              class="w-full rounded-xl border border-stone-300 px-4 py-3 text-stone-900 focus:border-[#92400e] focus:outline-none"
-            />
-          </div>
-          <div>
-            <label class="block text-sm font-medium text-stone-700 mb-1.5">Country / Destination Region *</label>
-            <input
-              type="text"
-              name="country"
-              required
-              placeholder="e.g. USA / Japan / UK"
-              class="w-full rounded-xl border border-stone-300 px-4 py-3 text-stone-900 focus:border-[#92400e] focus:outline-none"
-            />
-          </div>
-        </div>
-
+      <div class="space-y-10">
+        <!-- 分类 1：Wholesale Orders & Pricing -->
         <div>
-          <label class="block text-sm font-medium text-stone-700 mb-1.5">Interested Category &amp; Estimated Order</label>
-          <textarea
-            name="message"
-            rows="3"
-            placeholder="Tell us which series you are interested in (DIY Book Nooks, Miniature Dollhouses, 3D Wooden Puzzles) or if you'd like a 1-carton mixed trial quote..."
-            class="w-full rounded-xl border border-stone-300 px-4 py-3 text-stone-900 focus:border-[#92400e] focus:outline-none"
-          ></textarea>
+          <div class="flex items-center gap-2.5 bg-[#FAF6F0] border-l-4 border-[#78350f] px-4 py-3 mb-2">
+            <span class="text-lg">🛒</span>
+            <h3 class="text-lg font-bold text-[#78350f]">Wholesale Orders &amp; Pricing</h3>
+          </div>
+          <div class="divide-y divide-stone-200 border-b border-stone-200">
+            <details class="group py-4">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
+                <span>1. What is your minimum order quantity (MOQ), and can I mix designs?</span>
+                <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
+              </summary>
+              <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
+                Our trial MOQ starts at just 1 carton. For in-stock models across our 300+ SKU catalog, you are welcome to mix different Book Nooks, Miniature Houses, and 3D Wooden Puzzles in a single consolidated carton to test retail sell-through before scaling up.
+              </p>
+            </details>
+
+            <details class="group py-4">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
+                <span>2. How do I request your catalog and wholesale price list?</span>
+                <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
+              </summary>
+              <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
+                Fill out the inquiry form below or email Wing directly at <a href="mailto:wing@kansogoods.com" class="text-[#92400e] underline">wing@kansogoods.com</a> with your store name, store type, and destination country. We will reply within 12–24 hours with our 300+ SKU digital catalog, carton specs, and EXW/FOB Shenzhen wholesale price list.
+              </p>
+            </details>
+          </div>
         </div>
 
-        <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <button
-            type="submit"
-            class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#8B4513] hover:bg-[#6F360E] text-white font-semibold shadow-md transition-colors cursor-pointer"
-          >
-            Request Digital Catalog &amp; Price List
-          </button>
-          <p class="text-sm text-stone-500">
-            Prefer direct email? Write to <a href="mailto:info@kansogoods.com" class="font-medium text-[#8B4513] underline">info@kansogoods.com</a>
+        <!-- 分类 2：Packaging & Product Compliance -->
+        <div>
+          <div class="flex items-center gap-2.5 bg-[#FAF6F0] border-l-4 border-[#78350f] px-4 py-3 mb-2">
+            <span class="text-lg">📦</span>
+            <h3 class="text-lg font-bold text-[#78350f]">Packaging &amp; Product Compliance</h3>
+          </div>
+          <div class="divide-y divide-stone-200 border-b border-stone-200">
+            <details class="group py-4">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
+                <span>3. Do the product boxes display any factory brand names?</span>
+                <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
+              </summary>
+              <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
+                No. Standard export orders ship in clean, neutral retail packaging without factory logos—protecting your channel pricing and leaving space for your retail barcodes or importer labels. Custom OEM packaging is also available for volume orders.
+              </p>
+            </details>
+
+            <details class="group py-4">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
+                <span>4. Are instruction manuals in English, and do kits meet safety standards?</span>
+                <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
+              </summary>
+              <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
+                Yes. Every kit includes a step-by-step, full-color English illustrated manual. Our kits are crafted from basswood and compliant materials aligned with EN71, CE, and ASTM toy/craft standards (relevant documentation available upon request for specific models).
+              </p>
+            </details>
+
+            <details class="group py-4">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
+                <span>5. Are liquid glue and batteries included inside the retail boxes?</span>
+                <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
+              </summary>
+              <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
+                To comply with international air freight safety rules and avoid customs inspection holds, export kits ship without liquid glue or batteries (clearly noted inside the English manual). Many bookstore and craft shop partners display standard craft wood glue and AAA/button batteries near checkout as a convenient high-margin add-on.
+              </p>
+            </details>
+          </div>
+        </div>
+
+        <!-- 分类 3：Trade Terms, Shipping & QC -->
+        <div>
+          <div class="flex items-center gap-2.5 bg-[#FAF6F0] border-l-4 border-[#78350f] px-4 py-3 mb-2">
+            <span class="text-lg">🚚</span>
+            <h3 class="text-lg font-bold text-[#78350f]">Trade Terms, Shipping &amp; Quality Control</h3>
+          </div>
+          <div class="divide-y divide-stone-200 border-b border-stone-200">
+            <details class="group py-4">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
+                <span>6. What are your trade terms and shipping options?</span>
+                <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
+              </summary>
+              <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
+                All wholesale quotations are structured under <strong>EXW or FOB Shenzhen</strong>. In-stock trial orders typically dispatch within 3–7 business days. If you have a designated freight forwarder, we handle smooth cargo handover and export paperwork; if not, we can obtain competitive air express or sea freight estimates from established logistics partners for your review.
+              </p>
+            </details>
+
+            <details class="group py-4">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
+                <span>7. How is product quality inspected before shipment?</span>
+                <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
+              </summary>
+              <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
+                Each shipment undergoes pre-shipment QC checks covering accessory weight/count verification, power-on testing for touch-sensor LED modules, and wind-up checks for musical movements. Pre-shipment photos are shared before dispatch.
+              </p>
+            </details>
+
+            <details class="group py-4">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-semibold text-stone-900 text-base">
+                <span>8. What if parts are missing or damaged during transit?</span>
+                <span class="text-xl text-stone-500 group-open:rotate-45 transition-transform duration-200">+</span>
+              </summary>
+              <p class="mt-3 text-stone-600 text-sm leading-relaxed pr-6">
+                If any wooden boards, acrylic dust covers, or LED components arrive damaged or missing, send us a photo and we will arrange replacement parts with your next order or via express courier.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 底部 B2B 在线询盘表单与公司实体背书区 -->
+  <section id="inquiry" class="py-16 md:py-24 bg-[#FAF6F0]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="bg-white rounded-3xl shadow-xl border border-amber-900/10 p-8 md:p-12">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <p class="text-xs font-bold tracking-widest uppercase text-[#92400e]">Wholesale Price List &amp; Catalog</p>
+          <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mt-2">
+            Ready to Stock Bestselling Wooden Kits?
+          </h2>
+          <p class="mt-3 text-base text-stone-600">
+            Submit your inquiry below to receive our 300+ SKU digital catalog, carton specs, and EXW/FOB Shenzhen wholesale price sheet within 12–24 hours.
           </p>
         </div>
-      </form>
+
+        <form action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
+          <input type="hidden" name="access_key" value="8dfb5b66-c7b7-4c72-83db-b36d3817da76" />
+          <input type="hidden" name="subject" value="New B2B Wholesale Inquiry - Kanso Goods" />
+          <input type="hidden" name="from_name" value="Kanso Goods Website" />
+          <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="home-name" class="block text-sm font-medium text-stone-700 mb-1.5">Name *</label>
+              <input
+                id="home-name"
+                type="text"
+                name="name"
+                required
+                placeholder="e.g. Sarah Jenkins"
+                class="w-full rounded-xl border border-stone-300 px-4 py-3 text-stone-900 focus:border-[#92400e] focus:outline-none"
+              />
+            </div>
+            <div>
+              <label for="home-email" class="block text-sm font-medium text-stone-700 mb-1.5">Business Email *</label>
+              <input
+                id="home-email"
+                type="email"
+                name="email"
+                required
+                placeholder="sarah@yourstore.com"
+                class="w-full rounded-xl border border-stone-300 px-4 py-3 text-stone-900 focus:border-[#92400e] focus:outline-none"
+              />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="home-company" class="block text-sm font-medium text-stone-700 mb-1.5">Company / Store Name *</label>
+              <input
+                id="home-company"
+                type="text"
+                name="company"
+                required
+                placeholder="e.g. Maple Leaf Bookstore"
+                class="w-full rounded-xl border border-stone-300 px-4 py-3 text-stone-900 focus:border-[#92400e] focus:outline-none"
+              />
+            </div>
+            <div>
+              <label for="home-country" class="block text-sm font-medium text-stone-700 mb-1.5">Country / Destination Region *</label>
+              <input
+                id="home-country"
+                type="text"
+                name="country"
+                required
+                placeholder="e.g. USA / UK / Australia / Japan"
+                class="w-full rounded-xl border border-stone-300 px-4 py-3 text-stone-900 focus:border-[#92400e] focus:outline-none"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="home-message" class="block text-sm font-medium text-stone-700 mb-1.5">Interested Category &amp; Store Type</label>
+            <textarea
+              id="home-message"
+              name="message"
+              rows="3"
+              placeholder="Tell us about your store (independent bookstore, gift or craft shop) and which series you'd like to test (DIY Book Nooks, Miniature Houses, 3D Wooden Puzzles)..."
+              class="w-full rounded-xl border border-stone-300 px-4 py-3 text-stone-900 focus:border-[#92400e] focus:outline-none"
+            ></textarea>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <button
+              type="submit"
+              class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#8B4513] hover:bg-[#6F360E] text-white font-semibold shadow-md transition-colors cursor-pointer"
+            >
+              Request Digital Catalog &amp; Price List
+            </button>
+            <p class="text-sm text-stone-500">
+              Direct B2B Contact: <a href="mailto:wing@kansogoods.com" class="font-semibold text-[#8B4513] underline">wing@kansogoods.com</a> (Wing)
+            </p>
+          </div>
+        </form>
+      </div>
+
+      <!-- 法定公司抬头与官方社媒认证栏 -->
+      <div class="mt-8 bg-white/80 rounded-2xl p-6 border border-amber-900/10 text-sm text-stone-600 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div>
+          <p class="font-bold text-stone-900">SHENZHEN KANSO CREATIVE CO., LTD.</p>
+          <p class="text-xs text-stone-500 mt-0.5">
+            Office: Futian District, Shenzhen, China · Production Base: Partner Facilities in Dongguan, Guangdong
+          </p>
+        </div>
+        <div class="flex items-center gap-4 text-xs font-semibold text-[#92400e]">
+          <a
+            href="https://www.facebook.com/kansogoods"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="underline hover:text-[#6F360E]"
+          >
+            Facebook (@KansoGoods)
+          </a>
+          <span class="text-stone-300">|</span>
+          <a
+            href="https://www.instagram.com/kansogoods_/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="underline hover:text-[#6F360E]"
+          >
+            Instagram (@kansogoods_)
+          </a>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 </Layout>
