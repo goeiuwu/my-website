@@ -33,10 +33,6 @@ export const headerData = {
           text: '日本語',
           href: '/ja',
         },
-        /* {
-          text: '繁體中文',
-          href: '/zh',
-        }, */
       ],
     },
   ],
@@ -78,3 +74,5 @@ export const footerData = {
     { ariaLabel: 'Email', icon: 'tabler:mail', href: 'mailto:wing@kansogoods.com' },
   ],
   footNote:
+    '© 2026 Kanso Goods · Operated by <strong>SHENZHEN KANSO CREATIVE CO., LTD.</strong> (Futian District, Shenzhen, China) · Direct B2B: <a class="text-stone-800 hover:text-[#8B4513] underline" href="mailto:wing@kansogoods.com">wing@kansogoods.com</a> · General: <a class="text-stone-800 hover:text-[#8B4513] underline" href="mailto:info@kansogoods.com">info@kansogoods.com</a>',
+};
