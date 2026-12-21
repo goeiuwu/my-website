@@ -8,15 +8,19 @@ export const headerData = {
     },
     {
       text: 'Why Us',
-      href: '#features',
+      href: '/#features',
     },
     {
       text: 'How to Order',
-      href: '#process',
+      href: '/#process',
     },
     {
       text: 'FAQ',
-      href: '#faq',
+      href: '/#faq',
+    },
+    {
+      text: 'Contact',
+      href: getPermalink('/contact'),
     },
     {
       text: '🌐 Language',
@@ -29,17 +33,17 @@ export const headerData = {
           text: '日本語',
           href: '/ja',
         },
-       /* {
+        /* {
           text: '繁體中文',
           href: '/zh',
-        },*/
+        }, */
       ],
     },
   ],
   actions: [
     {
       text: 'Get Price List',
-      href: '#inquiry',
+      href: '/#inquiry',
     },
   ],
 };
@@ -47,20 +51,20 @@ export const headerData = {
 export const footerData = {
   links: [
     {
-      title: 'Products',
+      title: 'Wholesale Supply',
       links: [
-        { text: 'DIY Book Nooks', href: '/#products' },
-        { text: 'Wooden 3D Puzzles', href: '/#products' },
-        { text: '1-Carton Trial Orders', href: '#inquiry' },
-        { text: 'Neutral Packaging', href: '#features' },
+        { text: 'DIY Book Nooks (300+ SKUs)', href: '/#products' },
+        { text: 'Miniature Houses & 3D Puzzles', href: '/#products' },
+        { text: '1-Carton Mixed Trial MOQ', href: '/#inquiry' },
+        { text: 'Neutral Retail Packaging', href: '/#features' },
       ],
     },
     {
-      title: 'Company',
+      title: 'Company & Terms',
       links: [
-        { text: 'About Us', href: '#features' },
-        { text: 'Contact Us', href: '#inquiry' },
-        { text: 'FAQ', href: '#faq' },
+        { text: 'Why Kanso Goods', href: '/#features' },
+        { text: 'EXW & FOB Shipping FAQ', href: '/#faq' },
+        { text: 'Contact & Company Info', href: getPermalink('/contact') },
       ],
     },
   ],
@@ -69,9 +73,8 @@ export const footerData = {
     { text: 'Privacy Policy', href: getPermalink('/privacy') },
   ],
   socialLinks: [
-    { ariaLabel: 'Email', icon: 'tabler:mail', href: 'mailto:info@kansogoods.com' },
+    { ariaLabel: 'Facebook', icon: 'tabler:brand-facebook', href: 'https://www.facebook.com/kansogoods' },
+    { ariaLabel: 'Instagram', icon: 'tabler:brand-instagram', href: 'https://www.instagram.com/kansogoods_/' },
+    { ariaLabel: 'Email', icon: 'tabler:mail', href: 'mailto:wing@kansogoods.com' },
   ],
-  footNote: `
-    © 2026 Kanso Goods. All rights reserved. · Contact: <a class="text-stone-800 hover:text-[#8B4513] underline" href="mailto:info@kansogoods.com">info@kansogoods.com</a>
-  `,
-};
+  footNote:
