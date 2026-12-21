@@ -71,8 +71,9 @@ export const footerData = {
   socialLinks: [
     { ariaLabel: 'Facebook', icon: 'tabler:brand-facebook', href: 'https://www.facebook.com/kansogoods' },
     { ariaLabel: 'Instagram', icon: 'tabler:brand-instagram', href: 'https://www.instagram.com/kansogoods_/' },
-    { ariaLabel: 'Email', icon: 'tabler:mail', href: 'mailto:wing@kansogoods.com' },
+    { ariaLabel: 'Email', icon: 'tabler:mail', href: 'mailto:info@kansogoods.com' },
   ],
-  footNote:
-    '© 2026 Kanso Goods · Operated by <strong>SHENZHEN KANSO CREATIVE CO., LTD.</strong> (Futian District, Shenzhen, China) · Direct B2B: <a class="text-stone-800 hover:text-[#8B4513] underline" href="mailto:wing@kansogoods.com">wing@kansogoods.com</a> · General: <a class="text-stone-800 hover:text-[#8B4513] underline" href="mailto:info@kansogoods.com">info@kansogoods.com</a>',
+  footNote: `
+    © 2026 Kanso Goods · Operated by <strong>SHENZHEN KANSO CREATIVE CO., LTD.</strong> (Futian District, Shenzhen, China) · Wholesale Contact: <a class="text-stone-800 hover:text-[#8B4513] underline" href="mailto:info@kansogoods.com">info@kansogoods.com</a>
+  `,
 };
