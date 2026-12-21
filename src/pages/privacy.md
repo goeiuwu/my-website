@@ -39,6 +39,5 @@ If you have any questions about this Privacy Policy or wish to update your busin
 
 - **Company:** SHENZHEN KANSO CREATIVE CO., LTD.
 - **Office:** Futian District, Shenzhen, Guangdong, China
-- **Direct Wholesale Contact:** Wing — [wing@kansogoods.com](mailto:wing@kansogoods.com)
-- **General Inquiries:** [info@kansogoods.com](mailto:info@kansogoods.com)
+- **Email:** [info@kansogoods.com](mailto:info@kansogoods.com)
 - **Website:** [https://kansogoods.com](https://kansogoods.com)
