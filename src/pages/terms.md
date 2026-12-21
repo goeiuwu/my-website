@@ -13,7 +13,7 @@ This website serves as a B2B product showcase and inquiry portal for retailers, 
 
 ## Quotations, Trade Terms & Orders
 
-- **Quotations & Trade Terms:** All wholesale price lists, proforma invoices (PI), and commercial invoices are structured under **EXW or FOB Shenzhen (Incoterms® 2020)** unless otherwise agreed in writing. Pricing is subject to confirmation based on order volume and packaging specifications. Upon request, we can coordinate cargo handover to your designated freight forwarder or obtain reference air express and sea freight estimates from third-party logistics partners.
+- **Quotations & Trade Terms:** All wholesale price lists, proforma invoices (PI), and commercial invoices are structured under **EXW or FOB Shenzhen (Incoterms 2020)** unless otherwise agreed in writing. Pricing is subject to confirmation based on order volume and packaging specifications. Upon request, we can coordinate cargo handover to your designated freight forwarder or obtain reference air express and sea freight estimates from third-party logistics partners.
 - **Minimum Order Quantity (MOQ):** Standard trial wholesale orders start from 1 carton (including consolidated mixed-SKU cartons across eligible in-stock designs), as confirmed in your official Proforma Invoice.
 - **Packaging & Branding:** Unless custom OEM packaging is agreed upon in writing, standard export orders are supplied in clean, neutral retail packaging without third-party factory logos, leaving space for importer or retail barcode labels.
 - **Air-Freight Safety Compliance:** To comply with international air transport regulations and facilitate smooth customs clearance, standard export kits ship without liquid glue or batteries (noted inside the English illustrated manual).
@@ -24,4 +24,17 @@ All original website copy, layout designs, curated catalog materials, and the **
 
 ## Limitation of Liability
 
-While we strive to keep product specifications and
+While we strive to keep product specifications and stock availability accurate, **SHENZHEN KANSO CREATIVE CO., LTD.** shall not be liable for indirect or consequential damages arising from the use of this website, or for transit delays caused by international carriers, freight forwarders, or destination customs clearance.
+
+## Changes to These Terms
+
+We reserve the right to update these Terms and Conditions from time to time. Updated terms take effect upon posting on this page.
+
+## Contact Us
+
+If you have any questions regarding these Terms and Conditions or our wholesale supply terms, please contact us:
+
+- **Company:** SHENZHEN KANSO CREATIVE CO., LTD.
+- **Office:** Futian District, Shenzhen, Guangdong, China
+- **Email:** [info@kansogoods.com](mailto:info@kansogoods.com)
+- **Website:** [https://kansogoods.com](https://kansogoods.com)
